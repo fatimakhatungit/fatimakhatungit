@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Fatima Khatun</h1>
 
 <h3 align="center">
-Former Frontend Developer at ThemeHoly | React & Next.js Developer | Exploring Full Stack Development & AI
+Front-End Developer at ThemeHoly | 4 Years of Experience | Software Engineer | Next.js • React • TypeScript • Node.js • Express.js | Exploring AI Engineering 
 </h3>
 
 <p align="center">
@@ -150,6 +150,11 @@ My personal developer portfolio showcasing my experience, technical skills, and 
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatimakhatungit&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
+<p align="center">
+  <img alt="github contribution grid snake animation" src="https://github.com/eyasinarafat3485-gif/eyasinarafat3485-gif/raw/output/github-snake.svg" width="100%">
+</p>
+
 ### 🔥 Repository Stats & Streak
 
 <p align="center">
@@ -157,11 +162,11 @@ My personal developer portfolio showcasing my experience, technical skills, and 
   <img width="49%" src="https://streak-stats.demolab.com/?user=fatimakhatungit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 🏆 GitHub Trophies
+<!-- ### 🏆 GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=fatimakhatungit&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
+</p> -->
 
 ### 📈 Contribution Activity
 
